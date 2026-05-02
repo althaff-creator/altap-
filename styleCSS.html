@@ -1,0 +1,91 @@
+/* style.css */
+
+/* Pengaturan dasar untuk semua elemen */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9; /* Warna latar belakang halaman */
+    color: #333; /* Warna teks utama */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Kotak utama untuk konten */
+.container {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #007bff; /* Warna biru untuk judul */
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Gaya untuk Jam Digital */
+#digital-clock {
+    font-size: 3em;
+    font-weight: bold;
+    color: #28a745; /* Warna hijau untuk jam */
+    background-color: #e9ecef;
+    padding: 10px 20px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+}
+
+/* Gaya untuk Daftar Peminatan (di peminatan.html) */
+ul {
+    list-style-type: none; /* Hilangkan bullet default */
+    padding: 0;
+    margin-top: 20px;
+    text-align: left;
+}
+
+li {
+    background-color: #e2f0ff;
+    border-left: 5px solid #007bff;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+}
+
+/* Gaya untuk Tombol (Link) */
+.button-link {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #ffc107; /* Warna kuning untuk tombol utama */
+    color: #333;
+    text-decoration: none; /* Hilangkan garis bawah pada link */
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.button-link:hover {
+    background-color: #e0a800; /* Warna lebih gelap saat disentuh mouse */
+}
+
+/* Gaya khusus untuk Tombol Kembali */
+.back-button {
+    background-color: #dc3545; /* Warna merah untuk tombol kembali */
+    color: white;
+}
+
+.back-button:hover {
+    background-color: #c82333;
+}

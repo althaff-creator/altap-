@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coba di tekan enter</title>
+</head>
+<body>
+    <button onclick="changebackgroundcolor();">ubah warna Backround</button>
+    <a href="index.html" class="button-link">kembali</a>
+
+
+<script>
+    function salam (nama) {
+        "document.write"("selamat datang, " + nama + "!br/>");
+    }
+
+
+    function changebackgroundcolor () {
+        let color = ["red", "blue", "yellow", "green", "tosca", "purple","black","cyan","orange"];
+        let index = Math.floor(Math.random() * color.length);
+        console.log(index);
+        console.log(color[index]);
+        document.body.style.backgroundColor = color[index];
+  }
+     </script>        
+</body>
+</html>
